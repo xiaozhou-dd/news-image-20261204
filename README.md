@@ -22,4 +22,6 @@ draws the page with Pillow, and writes:
 - `entry.jpg` — 1024x1024, 317,315 bytes (the submitted image)
 - `/output/entry.png` — the same page as PNG
 
-Running it twice produces byte-identical files.
+Running it twice produces byte-identical files. If Pillow is missing,
+it copies the committed entry.jpg to /output/entry.png instead, so the
+run still exits 0.
